@@ -88,9 +88,9 @@ public class Gravity {
     // отдельный метод (виден только в Gravity, снаружи вызвать нельзя) с подсказкой по использованию - вынесен из main, чтобы не загромождать его
     private static void printHelp() {
         System.out.println("Использование:");
-        System.out.println("  java Gravity                  - интерактивный ввод данных");
-        System.out.println("  java Gravity m1 m2 r          - расчёт по аргументам командной строки");
-        System.out.println("  java Gravity help | --help    - показать эту подсказку");
+        System.out.println("  java Gravity                  - интерактивный ввод данных.");
+        System.out.println("  java Gravity m1 m2 r          - расчёт по аргументам командной строки.");
+        System.out.println("  java Gravity help | --help    - показать эту подсказку.");
         System.out.println("Пример: java Gravity 10 10 2");
     }
 }
